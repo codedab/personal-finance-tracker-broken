@@ -1,0 +1,40 @@
+date,description,amount,type
+2025-01-03,Shoprite Groceries,-12500,debit
+2025-01-05,MTN Airtime,-2000,debit
+2025-01-07,Salary,350000,credit
+2025-01-10,Uber Ride,-3500,debit
+2025-01-12,Netflix Subscription,-4500,debit
+2025-01-15,DSTV Subscription,-8000,debit
+2025-01-18,Chicken Republic,-4200,debit
+2025-01-20,Freelance Payment,85000,credit
+2025-01-22,Bolt Ride,-2800,debit
+2025-01-25,Shoprite Groceries,-15000,debit
+2025-01-28,Electricity Bill,-18000,debit
+2025-01-30,Data Subscription,-5000,debit
+2025-02-01,Salary,350000,credit
+2025-02-03,KFC,-3800,debit
+2025-02-05,Uber Ride,-4200,debit
+2025-02-08,Shoprite Groceries,-13500,debit
+2025-02-10,MTN Airtime,-2000,debit
+2025-02-12,Water Bill,-6500,debit
+2025-02-14,Valentine Dinner,-22000,debit
+2025-02-17,Netflix Subscription,-4500,debit
+2025-02-19,Freelance Payment,60000,credit
+2025-02-21,Bolt Ride,-3100,debit
+2025-02-24,Shoprite Groceries,-11000,debit
+2025-02-26,Data Subscription,-5000,debit
+2025-02-28,Electricity Bill,-19500,debit
+2025-03-01,Salary,350000,credit
+2025-03-04,Shoprite Groceries,-14200,debit
+2025-03-06,Uber Ride,-3900,debit
+2025-03-09,MTN Airtime,-2000,debit
+2025-03-11,DSTV Subscription,-8000,debit
+2025-03-13,Chicken Republic,-3600,debit
+2025-03-15,Netflix Subscription,-4500,debit
+2025-03-17,Freelance Payment,45000,credit
+2025-03-20,Shoprite Groceries,-16800,debit
+2025-03-22,Electricity Bill,-17200,debit
+2025-03-25,Bolt Ride,-2500,debit
+2025-03-27,Data Subscription,-5000,debit
+2025-03-29,Water Bill,-6500,debit
+2025-03-31,KFC,-4100,debit
